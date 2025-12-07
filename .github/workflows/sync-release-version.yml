@@ -22,7 +22,7 @@ jobs:
           paths: |
             README.md
       - name: Run git-cliff
-        uses: tj-actions/git-cliff@v1
+        uses: tj-actions/git-cliff@v2
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v6.0.5
         with:
