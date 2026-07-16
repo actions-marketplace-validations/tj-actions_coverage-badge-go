@@ -31,7 +31,7 @@ jobs:
           go_version_file: 'test/go.mod'
 
       - name: Setup go
-        uses: actions/setup-go@v5
+        uses: actions/setup-go@v7
         with:
           go-version-file: 'test/go.mod'
           cache: false
